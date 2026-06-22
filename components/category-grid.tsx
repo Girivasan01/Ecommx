@@ -13,8 +13,8 @@ export function CategoryGrid() {
       <div className="container">
         <SectionHeading
           eyebrow="Collections"
-          title="Curated by ritual, not by aisle."
-          description="Webaac collections are organized around the way premium technology lives with you: pocket, studio, sound, and movement."
+          title="Wardrobes curated by mood, movement, and silhouette."
+          description="Women, men, accessories, outerwear, essentials, and premium seasonal edits organized like a boutique floor."
           align="center"
         />
 
@@ -27,7 +27,7 @@ export function CategoryGrid() {
               viewport={{ once: true, margin: "-80px" }}
               transition={{ delay: index * 0.1, duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
               whileHover={{ y: -8 }}
-              className="group relative min-h-[500px] overflow-hidden rounded-[2.2rem] border border-white/10 bg-card"
+              className="group relative min-h-[500px] overflow-hidden rounded-[2.2rem] border border-black/10 bg-card"
             >
               <Image
                 src={category.image}
@@ -39,13 +39,13 @@ export function CategoryGrid() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/45 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7">
-                <div className="mb-5 inline-flex rounded-full border border-white/10 bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.2em] text-zinc-200 backdrop-blur-xl">
+                <div className="mb-5 inline-flex rounded-full border border-white/30 bg-white/20 px-3 py-1 text-xs uppercase tracking-[0.2em] text-white backdrop-blur-xl">
                   {category.count}
                 </div>
                 <div className="flex items-end justify-between gap-5">
                   <div>
                     <h3 className="text-3xl font-semibold leading-tight text-white">{category.title}</h3>
-                    <p className="mt-3 max-w-sm text-sm leading-6 text-zinc-300">{category.description}</p>
+                    <p className="mt-3 max-w-sm text-sm leading-6 text-zinc-200">{category.description}</p>
                   </div>
                   <span className="flex size-12 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white backdrop-blur-xl transition-colors group-hover:border-accent/40 group-hover:text-accent">
                     <ArrowUpRight className="size-5" />

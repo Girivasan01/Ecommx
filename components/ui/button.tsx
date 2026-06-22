@@ -9,12 +9,12 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-white text-black shadow-[0_18px_55px_rgba(255,255,255,0.16)] hover:-translate-y-0.5 hover:bg-zinc-100",
+          "bg-[#111111] text-white shadow-[0_18px_55px_rgba(17,17,17,0.18)] hover:-translate-y-0.5 hover:bg-black",
         accent:
-          "bg-accent text-black shadow-[0_18px_60px_rgba(34,211,238,0.28)] hover:-translate-y-0.5 hover:bg-cyan-200",
+          "bg-accent text-[#111111] shadow-[0_18px_60px_rgba(185,155,107,0.28)] hover:-translate-y-0.5 hover:bg-[#d0b887]",
         glass:
-          "border border-white/10 bg-white/[0.06] text-white backdrop-blur-2xl hover:-translate-y-0.5 hover:border-accent/40 hover:bg-white/[0.1]",
-        ghost: "text-zinc-300 hover:bg-white/[0.06] hover:text-white",
+          "border border-black/10 bg-white/55 text-[#111111] backdrop-blur-2xl hover:-translate-y-0.5 hover:border-accent/50 hover:bg-white/80",
+        ghost: "text-zinc-600 hover:bg-black/[0.04] hover:text-black",
       },
       size: {
         default: "h-11 px-5",

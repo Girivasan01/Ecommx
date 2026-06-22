@@ -2,19 +2,19 @@
 
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Play, ShieldCheck, Sparkles, Star, Truck } from "lucide-react";
+import { ArrowRight, Gem, Leaf, Ruler, Sparkles, Star, Truck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PremiumButton } from "@/components/premium-button";
 import { Button } from "@/components/ui/button";
 import { staggerContainer, staggerItem } from "@/components/animated-section";
 
 const heroImage =
-  "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1800&q=92";
+  "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=92";
 
 const trustItems = [
   { label: "Free priority delivery", icon: Truck },
-  { label: "Carbon-neutral materials", icon: Sparkles },
-  { label: "Private launch access", icon: ShieldCheck },
+  { label: "Ethically produced", icon: Leaf },
+  { label: "Complimentary tailoring", icon: Ruler },
 ];
 
 export function Hero() {
@@ -37,32 +37,31 @@ export function Hero() {
           className="mx-auto max-w-6xl text-center"
         >
           <motion.div variants={staggerItem}>
-            <Badge className="border-accent/30 bg-accent/10 text-cyan-100">
+            <Badge className="border-accent/40 bg-accent/10 text-[#5B4630]">
               <Sparkles className="mr-2 size-3.5 text-accent" />
-              The future of luxury technology
+              New season atelier launch
             </Badge>
           </motion.div>
           <motion.h1
             variants={staggerItem}
-            className="mt-7 text-balance text-6xl font-semibold leading-[0.9] tracking-normal text-white sm:text-7xl md:text-8xl lg:text-[9.5rem]"
+            className="mt-7 text-balance text-6xl font-semibold leading-[0.9] tracking-normal text-[#111111] sm:text-7xl md:text-8xl lg:text-[9.5rem]"
           >
-            Designed for the silent edge.
+            Designed for everyday icons.
           </motion.h1>
           <motion.p
             variants={staggerItem}
-            className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-zinc-300 sm:text-xl"
+            className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-zinc-600 sm:text-xl"
           >
-            Webaac creates rare connected objects for people who expect their technology to feel precise,
-            cinematic, and beautifully quiet.
+            Velora Atelier creates modern uniforms in rare fabrics, precise cuts, and a quiet visual language
+            made for the city, the studio, and the evening after.
           </motion.p>
           <motion.div variants={staggerItem} className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <PremiumButton variant="accent" size="lg" aria-label="Shop Webaac collection">
-              Shop collection
+            <PremiumButton variant="default" size="lg" aria-label="Shop women">
+              Shop women
               <ArrowRight className="size-4" />
             </PremiumButton>
-            <Button variant="glass" size="lg" aria-label="Watch design film">
-              <Play className="size-4 fill-white" />
-              Watch film
+            <Button variant="glass" size="lg" aria-label="Discover collection">
+              Discover collection
             </Button>
           </motion.div>
         </motion.div>
@@ -75,10 +74,10 @@ export function Hero() {
             transition={{ delay: 0.45, duration: 1, ease: [0.16, 1, 0.3, 1] }}
             className="gradient-border relative overflow-hidden rounded-[2.5rem] bg-card shadow-soft-xl"
           >
-            <div className="absolute inset-0 z-10 bg-[radial-gradient(circle_at_50%_12%,transparent,rgba(5,5,5,0.18)_48%,rgba(5,5,5,0.72)_100%)]" />
+            <div className="absolute inset-0 z-10 bg-[linear-gradient(180deg,rgba(17,17,17,0.02),rgba(17,17,17,0.54))]" />
             <Image
               src={heroImage}
-              alt="Webaac Arc One luxury phone"
+              alt="Velora Atelier editorial fashion campaign"
               width={1800}
               height={1100}
               priority
@@ -92,11 +91,11 @@ export function Hero() {
             >
               <div className="flex items-center gap-3">
                 <div className="flex size-11 items-center justify-center rounded-2xl bg-accent/15 text-accent">
-                  <ShieldCheck className="size-5" />
+                  <Gem className="size-5" />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-white">Concierge protected</p>
-                  <p className="text-xs text-zinc-400">2-year premium care</p>
+                  <p className="text-sm font-semibold text-[#111111]">Season 04</p>
+                  <p className="text-xs text-zinc-600">Tailoring in motion</p>
                 </div>
               </div>
             </motion.div>
@@ -118,7 +117,7 @@ export function Hero() {
                       <Star key={index} className="size-3.5 fill-current" />
                     ))}
                   </div>
-                  <p className="mt-1 text-xs text-zinc-400">Trusted by 24k collectors</p>
+                  <p className="mt-1 text-xs text-zinc-600">Loved by 24k members</p>
                 </div>
               </div>
             </motion.div>
@@ -129,7 +128,7 @@ export function Hero() {
               <motion.div
                 key={label}
                 whileHover={{ y: -5, scale: 1.01 }}
-                className="glass flex items-center justify-center gap-3 rounded-3xl px-4 py-4 text-sm text-zinc-300"
+                className="glass flex items-center justify-center gap-3 rounded-3xl px-4 py-4 text-sm text-zinc-700"
               >
                 <Icon className="size-4 text-accent" />
                 {label}

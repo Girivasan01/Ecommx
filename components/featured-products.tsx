@@ -12,17 +12,17 @@ export function FeaturedProducts() {
       <div className="container">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
-            eyebrow="Featured products"
-            title="Objects with quiet power and unmistakable presence."
-            description="A curated suite of devices, audio, and wearables engineered with obsessive materials, invisible performance, and retail-grade delight."
+            eyebrow="Trending now"
+            title="Modern essentials with the posture of couture."
+            description="Seasonal icons across tailoring, soft structure, footwear, and elevated basics. Each piece is styled for a complete wardrobe, not a single moment."
           />
           <motion.div
             initial={{ opacity: 0, x: 24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="max-w-sm rounded-[2rem] border border-white/10 bg-white/[0.045] p-5 text-sm leading-6 text-zinc-400 backdrop-blur-xl"
+            className="max-w-sm rounded-[2rem] border border-black/10 bg-white/70 p-5 text-sm leading-6 text-zinc-600 backdrop-blur-xl"
           >
-            Launch pricing includes private setup, priority delivery, and limited edition Webaac care for early collectors.
+            Complimentary priority shipping, atelier packaging, and first access to limited sizes are included for members this season.
           </motion.div>
         </div>
 

@@ -1,26 +1,29 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useMotionTemplate, useScroll, useTransform } from "framer-motion";
-import { Menu, Search, ShoppingBag, X } from "lucide-react";
+import { Heart, Menu, Search, ShoppingBag, X } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { label: "Products", href: "#products" },
+  { label: "New Arrivals", href: "#products" },
+  { label: "Women", href: "#collections" },
+  { label: "Men", href: "#collections" },
+  { label: "Accessories", href: "#collections" },
   { label: "Collections", href: "#collections" },
-  { label: "Design", href: "#design" },
+  { label: "Sale", href: "#products" },
   { label: "Journal", href: "#journal" },
+  { label: "About", href: "#design" },
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const { scrollY } = useScroll();
-  const opacity = useTransform(scrollY, [0, 120], [0.66, 0.92]);
+  const opacity = useTransform(scrollY, [0, 120], [0.72, 0.94]);
   const blur = useTransform(scrollY, [0, 120], [14, 28]);
-  const backgroundColor = useMotionTemplate`rgba(11, 11, 11, ${opacity})`;
+  const backgroundColor = useMotionTemplate`rgba(255, 255, 255, ${opacity})`;
   const backdropFilter = useMotionTemplate`blur(${blur}px)`;
 
   return (
@@ -32,22 +35,22 @@ export function Navbar() {
     >
       <motion.nav
         style={{ backgroundColor, backdropFilter }}
-        className="mx-auto flex h-16 max-w-[1400px] items-center justify-between rounded-full border border-white/10 bg-surface/80 px-3 shadow-[0_20px_80px_rgba(0,0,0,0.38)] backdrop-blur-2xl md:px-5"
+        className="mx-auto flex h-16 max-w-[1400px] items-center justify-between rounded-full border border-black/10 bg-surface/80 px-3 shadow-[0_20px_80px_rgba(17,17,17,0.10)] backdrop-blur-2xl md:px-5"
         aria-label="Primary navigation"
       >
         <Link href="#" className="premium-focus flex items-center gap-3 rounded-full">
-          <span className="relative flex size-10 items-center justify-center overflow-hidden rounded-full border border-white/10 bg-white">
-            <Image src="/webaac-logo.jpg" alt="Webaac" width={30} height={30} priority className="object-contain" />
+          <span className="relative flex size-10 items-center justify-center overflow-hidden rounded-full border border-black/10 bg-[#111111] text-[11px] font-semibold tracking-[-0.02em] text-white">
+            VA
           </span>
-          <span className="text-sm font-semibold uppercase tracking-[0.32em] text-white">Webaac</span>
+          <span className="text-sm font-semibold uppercase tracking-[0.32em] text-[#111111]">Velora</span>
         </Link>
 
-        <div className="hidden items-center gap-1 md:flex">
+        <div className="hidden items-center gap-1 lg:flex">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="premium-focus group relative rounded-full px-4 py-2 text-sm text-zinc-400 transition-colors hover:text-white"
+              className="premium-focus group relative rounded-full px-3 py-2 text-sm text-zinc-600 transition-colors hover:text-black xl:px-4"
             >
               {item.label}
               <span className="absolute bottom-1.5 left-4 right-4 h-px origin-left scale-x-0 bg-accent transition-transform duration-300 group-hover:scale-x-100" />
@@ -55,9 +58,12 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <Button variant="ghost" size="icon" aria-label="Search">
             <Search className="size-4" />
+          </Button>
+          <Button variant="ghost" size="icon" aria-label="Wishlist">
+            <Heart className="size-4" />
           </Button>
           <Button variant="glass" size="sm">
             <ShoppingBag className="size-4" />
@@ -68,7 +74,7 @@ export function Navbar() {
         <Button
           variant="glass"
           size="icon"
-          className="md:hidden"
+          className="lg:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
         >
@@ -83,7 +89,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.98 }}
             transition={{ duration: 0.24 }}
-            className="mx-auto mt-3 max-w-[1400px] rounded-[28px] border border-white/10 bg-surface/95 p-3 shadow-soft-xl backdrop-blur-2xl md:hidden"
+            className="mx-auto mt-3 max-w-[1400px] rounded-[28px] border border-black/10 bg-surface/95 p-3 shadow-soft-xl backdrop-blur-2xl lg:hidden"
           >
             {navItems.map((item) => (
               <Link
@@ -91,7 +97,7 @@ export function Navbar() {
                 href={item.href}
                 onClick={() => setOpen(false)}
                 className={cn(
-                  "premium-focus flex rounded-2xl px-4 py-3 text-sm font-medium text-zinc-300 transition-colors hover:bg-white/[0.06] hover:text-white",
+                  "premium-focus flex rounded-2xl px-4 py-3 text-sm font-medium text-zinc-700 transition-colors hover:bg-black/[0.04] hover:text-black",
                 )}
               >
                 {item.label}

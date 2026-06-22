@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Webaac | Luxury Technology Commerce",
+  title: "Velora Atelier | Luxury Fashion Commerce",
   description:
-    "A premium ecommerce experience for Webaac, showcasing elegant connected technology, luxury accessories, and future-ready devices.",
+    "An editorial luxury fashion ecommerce experience for Velora Atelier, featuring modern tailoring, seasonal collections, and refined essentials.",
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <body>
         <div className="noise-overlay" aria-hidden="true" />
         {children}

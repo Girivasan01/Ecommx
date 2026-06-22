@@ -1,17 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BatteryCharging, Gem, LockKeyhole, Recycle, Sparkles, Waves } from "lucide-react";
+import { Gem, Hand, Leaf, Ruler, Scissors, Sparkles } from "lucide-react";
 import { AnimatedSection, staggerContainer, staggerItem } from "@/components/animated-section";
 import { SectionHeading } from "@/components/section-heading";
 
 const benefits = [
-  { title: "Cinematic performance", icon: Sparkles, copy: "Edge AI, silent thermals, and tuned displays keep every moment instant and fluid." },
-  { title: "Private by architecture", icon: LockKeyhole, copy: "On-device intelligence and encrypted device handoff protect your digital rituals." },
-  { title: "Rare materials", icon: Gem, copy: "Ceramic, titanium, sapphire, and recycled alloys finished with jewelry-level tolerances." },
-  { title: "Long-life energy", icon: BatteryCharging, copy: "Adaptive battery systems learn your daily cadence and preserve capacity over time." },
-  { title: "Acoustic calm", icon: Waves, copy: "Noise control, spatial tuning, and vibration discipline create a quieter environment." },
-  { title: "Circular promise", icon: Recycle, copy: "Trade-in, repair, and low-waste packaging are built into every launch." },
+  { title: "Modern tailoring", icon: Ruler, copy: "Relaxed proportions, precise shoulder lines, and hems designed to move with the body." },
+  { title: "Premium fabrics", icon: Gem, copy: "Organic cotton, merino wool, French linen, and Italian leather selected for texture and longevity." },
+  { title: "Hand finished", icon: Hand, copy: "Buttons, seams, linings, and interior details are reviewed like visible design moments." },
+  { title: "Timeless design", icon: Sparkles, copy: "Silhouettes avoid seasonal noise so the wardrobe remains relevant after the campaign ends." },
+  { title: "Conscious production", icon: Leaf, copy: "Small-batch manufacturing, recycled materials, and low-waste packaging guide each release." },
+  { title: "Alteration mindset", icon: Scissors, copy: "Garments are built with considered ease, clean recovery, and tailoring-friendly construction." },
 ];
 
 export function WhyChooseUs() {
@@ -20,9 +20,9 @@ export function WhyChooseUs() {
       <div className="container">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <SectionHeading
-            eyebrow="Why Webaac"
-            title="Luxury is what remains when friction disappears."
-            description="Every product is designed as a complete relationship: hardware, software, service, packaging, and support moving as one."
+            eyebrow="Atelier values"
+            title="Luxury is felt in the spaces between stitches."
+            description="Velora Atelier designs a complete wardrobe system: refined materials, exacting construction, quiet service, and pieces that become more personal with wear."
           />
 
           <motion.div
@@ -37,13 +37,13 @@ export function WhyChooseUs() {
                 key={benefit.title}
                 variants={staggerItem}
                 whileHover={{ y: -6, scale: 1.01 }}
-                className="gradient-border rounded-[2rem] bg-white/[0.045] p-6 backdrop-blur-xl"
+                className="gradient-border rounded-[2rem] bg-white/70 p-6 backdrop-blur-xl"
               >
                 <div className="flex size-12 items-center justify-center rounded-2xl bg-accent/10 text-accent">
                   <benefit.icon className="size-5" />
                 </div>
-                <h3 className="mt-6 text-xl font-semibold text-white">{benefit.title}</h3>
-                <p className="mt-3 text-sm leading-6 text-zinc-400">{benefit.copy}</p>
+                <h3 className="mt-6 text-xl font-semibold text-[#111111]">{benefit.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-zinc-600">{benefit.copy}</p>
               </motion.div>
             ))}
           </motion.div>

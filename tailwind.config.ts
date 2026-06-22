@@ -19,15 +19,15 @@ const config: Config = {
     },
     extend: {
       colors: {
-        background: "#050505",
-        surface: "#0B0B0B",
-        card: "#111111",
-        border: "rgba(255,255,255,0.08)",
-        muted: "#A1A1AA",
+        background: "#FAFAF8",
+        surface: "#FFFFFF",
+        card: "#F4F4F2",
+        border: "rgba(17,17,17,0.10)",
+        muted: "#6B7280",
         accent: {
-          DEFAULT: "#22D3EE",
-          soft: "rgba(34, 211, 238, 0.14)",
-          glow: "rgba(34, 211, 238, 0.38)",
+          DEFAULT: "#B99B6B",
+          soft: "rgba(185, 155, 107, 0.16)",
+          glow: "rgba(185, 155, 107, 0.34)",
         },
       },
       borderRadius: {
@@ -35,12 +35,12 @@ const config: Config = {
         "5xl": "2.5rem",
       },
       boxShadow: {
-        glow: "0 0 60px rgba(34, 211, 238, 0.22)",
-        "soft-xl": "0 24px 90px rgba(0,0,0,0.45)",
+        glow: "0 24px 80px rgba(185, 155, 107, 0.22)",
+        "soft-xl": "0 24px 90px rgba(17,17,17,0.12)",
       },
       backgroundImage: {
         "grid-lines":
-          "linear-gradient(to right, rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.045) 1px, transparent 1px)",
+          "linear-gradient(to right, rgba(17,17,17,0.045) 1px, transparent 1px), linear-gradient(to bottom, rgba(17,17,17,0.045) 1px, transparent 1px)",
       },
       keyframes: {
         shimmer: {
